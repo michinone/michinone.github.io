@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-en="Michinone friend request">ミチノネの友達申請</title>
+<meta property="og:title" content="ミチノネの友達申請 / Michinone friend request">
+<meta property="og:site_name" content="ミチノネ / Michinone">
+<meta property="og:image" content="https://michinone.github.io/icon.png">
+<link rel="icon" href="/icon.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+<script src="/language.js" defer></script>
+<script src="/invite.js" defer></script>
+</head>
+<body>
+<main>
+  <img src="/icon.png" alt="" width="88" height="88">
+  <p class="name" data-en="Michinone">ミチノネ</p>
+  <div id="invitation">
+    <h1 data-en="You have a friend request">友達申請が届いています</h1>
+    <p data-en="Michinone is an iPhone app where the genres you've heard light up on a map. Become friends to see your two maps together.">ミチノネは、聴いた音楽のジャンルがマップの上で光るiPhoneアプリです。友達になると、2人のマップを重ねて見られます。</p>
+    <a id="open" class="button" href="michinone://invite" data-en="Open in Michinone">ミチノネで開く</a>
+    <p class="note" data-en="Song names and listening dates are not shared">聴いた曲名や聴いた日は共有されません</p>
+    <p id="other" class="note" data-en="Open this link on an iPhone" hidden>iPhoneでこのリンクを開いてください</p>
+    <!-- App Storeに公開したら、hrefを入れてhiddenを外す -->
+    <p id="download" hidden><a href="" data-en="Download the app here">アプリのダウンロードはこちらから</a></p>
+  </div>
+  <div id="broken" hidden>
+    <h1 data-en="This invitation can't be opened">この招待は開けません</h1>
+    <p data-en="Ask your friend to send the link again.">友達に、もう一度リンクを送ってもらってください。</p>
+  </div>
+</main>
+</body>
+</html>

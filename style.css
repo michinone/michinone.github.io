@@ -1,0 +1,23 @@
+:root { color-scheme: dark; }
+* { box-sizing: border-box; margin: 0; }
+[hidden] { display: none !important; }
+body { background: #070916; color: #F3F4FF; font: 17px/1.8 -apple-system, "Hiragino Sans", "Noto Sans JP", sans-serif; }
+main { max-width: 420px; min-height: 100vh; min-height: 100svh; margin: 0 auto; padding: 72px 28px 40px; text-align: center; }
+img { display: block; margin: 0 auto; border-radius: 20px; }
+.name { margin-top: 14px; letter-spacing: .2em; text-indent: .2em; }
+h1 { margin-top: 44px; font-size: 23px; line-height: 1.5; font-weight: 600; }
+h1 + p { margin-top: 16px; text-align: left; }
+.button { display: block; margin-top: 36px; padding: 13px; border-radius: 12px; background: #F2EFFF; color: #070916; font-weight: 600; text-decoration: none; }
+.note { margin-top: 16px; color: #A8ADCA; font-size: 14px; }
+#download { margin-top: 32px; }
+#download a { color: #F3F4FF; }
+.document { max-width: 680px; padding-top: 28px; text-align: left; font-size: 16px; }
+.document h1 { margin-top: 28px; }
+.document h2 { margin-top: 40px; font-size: 19px; line-height: 1.5; font-weight: 600; }
+.document h3 { margin-top: 20px; font-size: 16px; font-weight: 600; }
+.document p { margin-top: 12px; }
+.document ul { margin-top: 12px; padding-left: 1.3em; }
+.document li { margin-top: 6px; }
+.document a { color: #B9C6FF; overflow-wrap: anywhere; }
+.languages { display: flex; gap: 20px; justify-content: flex-end; font-size: 14px; }
+.languages a[aria-current] { color: #F3F4FF; text-decoration: none; }
